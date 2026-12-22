@@ -72,22 +72,23 @@
 <body class="bg-paper text-ink font-serif antialiased pt-[env(safe-area-inset-top)]">
 
 <!-- ============ HEADER ============ -->
-<header class="fixed inset-x-0 top-[env(safe-area-inset-top)] z-20 flex h-[92px] flex-col justify-center gap-3 border-b hairline bg-paper/85 px-5 backdrop-blur-md lg:grid lg:h-[68px] lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-0 lg:px-10">
+<header class="fixed inset-x-0 top-[env(safe-area-inset-top)] z-20 flex h-[112px] flex-col justify-center gap-3 border-b hairline bg-paper/85 px-5 backdrop-blur-md sm:h-[92px] lg:grid lg:h-[68px] lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-0 lg:px-10">
   <a href="#hero" class="order-1 whitespace-nowrap text-center text-[19px] uppercase tracking-[.15em] lg:order-2 lg:text-[22px]">Anastasia Adeler</a>
-  <div class="order-2 grid w-full grid-cols-3 items-center lg:contents">
+  <div class="order-2 mx-auto flex w-full max-w-[290px] flex-wrap items-center justify-center gap-x-4 gap-y-1 sm:max-w-none sm:justify-between lg:contents">
     <nav class="meta contents lg:order-1 lg:flex lg:items-center lg:gap-8" aria-label="Primary">
-      <a href="#publications" class="justify-self-start whitespace-nowrap py-2 opacity-85 transition-opacity hover:opacity-100">Work</a>
+      <a href="#publications" class="whitespace-nowrap py-2 opacity-85 transition-opacity hover:opacity-100">Work</a>
     </nav>
-    <nav class="meta contents lg:order-3 lg:flex lg:items-center lg:justify-end lg:gap-8">
-      <a href="https://livingroomstalk.com/" target="_blank" rel="noopener noreferrer" class="justify-self-center whitespace-nowrap py-2 opacity-85 transition-opacity hover:opacity-100">Living Rooms<span class="hidden lg:inline"> ↗</span></a>
-      <a href="#about" class="justify-self-end whitespace-nowrap py-2 opacity-85 transition-opacity hover:opacity-100">About</a>
+    <nav class="meta contents lg:order-3 lg:flex lg:items-center lg:justify-end lg:gap-3 xl:gap-8">
+      <a href="https://livingroomstalk.com/" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap py-2 opacity-85 transition-opacity hover:opacity-100">Living Rooms<span class="hidden xl:inline"> ↗</span></a>
+      <a href="https://thetwelvesundays.substack.com" target="_blank" rel="noopener noreferrer" class="whitespace-nowrap py-2 opacity-85 transition-opacity hover:opacity-100">The Twelve Sundays<span class="hidden xl:inline"> ↗</span></a>
+      <a href="#about" class="whitespace-nowrap py-2 opacity-85 transition-opacity hover:opacity-100">About</a>
     </nav>
   </div>
 </header>
 
 <main>
 <!-- ============ HERO ============ -->
-<section id="hero" class="grid min-h-screen grid-cols-1 pt-[92px] md:grid-cols-2 lg:pt-[68px]">
+<section id="hero" class="grid min-h-screen grid-cols-1 pt-[112px] sm:pt-[92px] md:grid-cols-2 lg:pt-[68px]">
   <div class="relative aspect-[4/5] bg-[#3b3a38] md:aspect-auto md:min-h-[560px]">
     <picture class="block">
       <source type="image/webp" srcset="./assets/img/hero-2096-560.webp 560w, ./assets/img/hero-2096-840.webp 840w, ./assets/img/hero-2096-1122.webp 1122w" sizes="(min-width: 768px) 50vw, 100vw">
@@ -100,8 +101,9 @@
     </h1>
     <p class="mb-8 mt-10 max-w-[30ch] text-[clamp(20px,1.7vw,24px)] leading-[1.5]">Writing about history, archaeology, cultural heritage, and the human stories that connect them.</p>
     <div class="meta flex flex-col gap-2 text-balance leading-[1.7] text-mute">
-      <span>Writer and Editor: Popular Archaeology Magazine</span>
-      <span>Founder: <b class="font-medium text-ink">Living Rooms</b></span>
+      <span>Writer and Editor: <a href="https://popular-archaeology.com/" target="_blank" rel="noopener noreferrer" class="border-b border-current transition-opacity hover:opacity-55">Popular Archaeology Magazine</a></span>
+      <span>Founder: <a href="https://livingroomstalk.com/" target="_blank" rel="noopener noreferrer" class="border-b border-current transition-opacity hover:opacity-55">Living Rooms</a></span>
+      <span>Author: <a href="https://thetwelvesundays.substack.com" target="_blank" rel="noopener noreferrer" class="border-b border-current transition-opacity hover:opacity-55">The Twelve Sundays</a></span>
     </div>
     <div class="mt-11 flex flex-col items-center gap-[18px] font-sans text-sm">
       <a href="#about" class="transition-opacity hover:opacity-55">About Anastasia <span class="hidden lg:inline">↓</span></a>
@@ -127,7 +129,7 @@
       <p class="mb-[1.6em] text-[18px] leading-[1.65] md:text-[clamp(24px,2.5vw,28px)] md:leading-[1.45]">Anastasia Adeler is a writer, journalist, and editor whose work explores history, archaeology, cultural heritage, and the human experience behind them.</p>
       <p class="mb-[1.3em] text-[18px] leading-[1.65] text-[#2a2a28] md:text-[20px]">She is an editor at <a href="https://popular-archaeology.com/" target="_blank" rel="noopener noreferrer" class="border-b border-current transition-opacity hover:opacity-55">Popular Archaeology Magazine</a>, where her work includes editorial development, special projects, and writing on archaeological discoveries, museums, and the preservation of the past.</p>
       <p class="mb-[1.3em] text-[18px] leading-[1.65] text-[#2a2a28] md:text-[20px]">Her reporting takes her from archaeological sites and museum collections to contemporary places where history remains part of everyday life. She is particularly interested in the relationship between people and places, cultural memory, and identity. Regardless of the period or subject, people remain at the center of her work.</p>
-      <p class="text-[18px] leading-[1.65] text-[#2a2a28] md:text-[20px]">She is also the founder of <a href="https://livingroomstalk.com/" target="_blank" rel="noopener noreferrer" class="border-b border-current transition-opacity hover:opacity-55">Living Rooms</a>, an independent editorial project featuring long-form interviews with people of different nationalities, backgrounds, and walks of life.</p>
+      <p class="text-[18px] leading-[1.65] text-[#2a2a28] md:text-[20px]">Alongside her editorial work, she founded <a href="https://livingroomstalk.com/" target="_blank" rel="noopener noreferrer" class="border-b border-current transition-opacity hover:opacity-55">Living Rooms</a>, an independent project dedicated to long-form interviews with people of different nationalities, backgrounds, and walks of life. She also writes <a href="https://thetwelvesundays.substack.com" target="_blank" rel="noopener noreferrer" class="border-b border-current transition-opacity hover:opacity-55">The Twelve Sundays</a>, a literary and cultural publication exploring art, history, literature, pleasure, and the senses.</p>
     </div>
   </div>
 </section>
@@ -139,7 +141,7 @@
     <div class="meta mt-4 text-mute">02 / Publications</div>
   </div>
 
-  <!-- Newest first; the Living Rooms project closes the list. To add an article, copy one <a> block below and edit year/title/outlet/url. -->
+  <!-- Newest first. To add an article, copy one <a> block below and edit year/title/outlet/url. -->
   <div id="rows" class="border-b hairline">
     <a href="https://popular-archaeology.com/article/the-people-in-the-dirt/" target="_blank" rel="noopener noreferrer" class="group grid grid-cols-1 items-center gap-2.5 border-t hairline py-[26px] transition-colors duration-300 hover:bg-ink/[.03] md:grid-cols-[110px_1fr_300px] md:gap-6 md:py-[30px]">
       <span class="flex items-center justify-between md:contents">
@@ -231,32 +233,29 @@
       </span>
       <span class="text-[clamp(24px,2.3vw,28px)] leading-[1.2] transition-transform duration-300 group-hover:translate-x-1 md:order-2">Time Traveling in Philadelphia</span>
     </a>
-    <a href="https://livingroomstalk.com/" target="_blank" rel="noopener noreferrer" class="group grid grid-cols-1 items-center gap-2.5 border-t hairline py-[26px] transition-colors duration-300 hover:bg-ink/[.03] md:grid-cols-[110px_1fr_300px] md:gap-6 md:py-[30px]">
-      <span class="flex items-center justify-between md:contents">
-        <span class="meta text-mute md:order-1">2025–Present</span>
-        <span class="meta flex justify-between gap-3 text-mute md:order-3">
-          <span>Living Rooms</span>
-          <i aria-hidden="true" class="hidden not-italic opacity-100 transition-all duration-300 lg:inline md:-translate-x-1 md:translate-y-1 md:opacity-0 md:group-hover:translate-x-0 md:group-hover:translate-y-0 md:group-hover:opacity-100">↗</i>
-        </span>
-      </span>
-      <span class="text-[clamp(24px,2.3vw,28px)] leading-[1.2] transition-transform duration-300 group-hover:translate-x-1 md:order-2">Living Rooms — Long-Form Interviews</span>
-    </a>
   </div>
 </section>
 
 <!-- ============ CONTACT & FOOTER ============ -->
 <section id="contact" class="bg-obsidian px-5 pt-20 text-paper md:px-10 md:pt-[clamp(100px,11vw,150px)]">
   <div class="pb-[clamp(90px,12vw,170px)] pt-4 text-center">
-    <h2 class="text-[clamp(44px,7vw,96px)] font-normal uppercase leading-none">Let’s <em class="font-light normal-case">Correspond</em></h2>
-    <a href="mailto:wearelivingrooms@gmail.com" class="mt-10 inline-block border-b border-transparent pb-[3px] font-sans text-base transition-colors hover:border-current">wearelivingrooms@gmail.com <span class="hidden lg:inline">→</span></a>
-    <!-- Contact links. To add another (e.g. LinkedIn), add one <li> below
-         with the same link classes and update the href and label. -->
+    <h2 class="text-[clamp(28px,9vw,44px)] font-normal uppercase leading-none md:text-[clamp(44px,7vw,96px)]">Correspondence</h2>
+    <p class="mx-auto mt-4 max-w-[30ch] text-[18px] leading-[1.5] text-paper/70">For editorial inquiries, collaborations, and cultural projects.</p>
+    <a href="mailto:anastasiaadeler@gmail.com" class="mt-10 inline-block border-b border-transparent pb-[3px] font-sans text-base transition-colors hover:border-current">anastasiaadeler@gmail.com <span class="hidden lg:inline">→</span></a>
+    <!-- Contact links. To add another, add one <li> below with the same
+         link classes and update the href and label. -->
     <ul class="mt-8 flex flex-col items-center">
       <li>
         <a href="https://www.instagram.com/anastasia_adeler/" target="_blank" rel="noopener noreferrer" class="inline-block py-2 font-sans text-sm text-paper/70 underline decoration-paper/30 underline-offset-4 transition-colors hover:text-paper hover:decoration-paper">Instagram<span class="hidden lg:inline"> ↗</span></a>
       </li>
       <li>
         <a href="https://www.instagram.com/populararchaeology/" target="_blank" rel="noopener noreferrer" class="inline-block py-2 font-sans text-sm text-paper/70 underline decoration-paper/30 underline-offset-4 transition-colors hover:text-paper hover:decoration-paper">Popular Archaeology Instagram<span class="hidden lg:inline"> ↗</span></a>
+      </li>
+      <li>
+        <a href="https://thetwelvesundays.substack.com" target="_blank" rel="noopener noreferrer" class="inline-block py-2 font-sans text-sm text-paper/70 underline decoration-paper/30 underline-offset-4 transition-colors hover:text-paper hover:decoration-paper">The Twelve Sundays (Substack)<span class="hidden lg:inline"> ↗</span></a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/anastasia-adeler-a50663456?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="inline-block py-2 font-sans text-sm text-paper/70 underline decoration-paper/30 underline-offset-4 transition-colors hover:text-paper hover:decoration-paper">LinkedIn<span class="hidden lg:inline"> ↗</span></a>
       </li>
     </ul>
   </div>

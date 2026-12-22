@@ -8,7 +8,12 @@
    ------------------------------------------------------------------ */
 
 html {
-  scroll-padding-top: 92px;
+  scroll-padding-top: 112px;
+}
+@media (min-width: 640px) {
+  html {
+    scroll-padding-top: 92px;
+  }
 }
 @media (min-width: 1024px) {
   html {
